@@ -1,0 +1,14 @@
+/* article area: free text and pictures, added from the page editor */
+.art-body{max-width:820px;margin:0 auto}
+.art-blk{margin:0 0 22px}
+.art-blk p{font-size:18px;line-height:2.1;color:#4a4a4a;margin:0}
+.art-blk h3{font-size:26px;line-height:1.5;color:var(--ink);margin:16px 0 0}
+.art-fig{margin:8px 0}
+.art-fig img{display:block;width:100%;max-height:520px;object-fit:cover;background:#12151f}
+.art-fig figcaption{font-size:14px;line-height:1.7;color:#8a7650;text-align:center;margin-top:8px}
+.pg-addrow{display:none;flex-wrap:wrap;gap:8px;padding:16px 0 4px;margin-top:6px;border-top:1px dashed var(--gold)}
+body.pg-editing .pg-addrow{display:flex}
+body.pg-editing .art-body{min-height:60px}
+html[data-night=on] .art-blk p{color:#b3bacd}
+html[data-night=on] .art-blk h3{color:#f1f3f9}
+@media(max-width:575px){.art-blk p{font-size:17px}.art-blk h3{font-size:22px}}
