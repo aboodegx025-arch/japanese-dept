@@ -368,7 +368,3 @@ html[data-night=on] .t-deg{color:#cbb58b}
 .slider_title{margin:0}
 @media(max-width:991px){.slider_img img.photo{min-height:580px}.slider_img .carousel-caption{bottom:44px}.slider_title h1{margin-bottom:12px}.slider_title .slider-btn{margin-top:20px}}
 
-
-/* نسخة العرض: إخفاء كل أدوات التعديل */
-.ev-bar,.mg-bar,.pg-bar,.fe-bar,.pg-tools,.pg-addrow,.x-tools,.mg-tools,.pg-txt{display:none!important}
-.admin-entry{text-align:center;padding:10px 0 14px;font-size:12px;opacity:.45}.admin-entry a{color:inherit;text-decoration:underline}.admin-entry a:hover{opacity:1}
