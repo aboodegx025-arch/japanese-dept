@@ -57,8 +57,11 @@ function strip(c){$$('.pg-tools,.pg-addrow,.x-tools,.pg-txt,.mg-tools,.fe-ui',c)
 
 /* ---------- operations (the same code runs live and when the page loads) ---------- */
 var lastNew=null;
+/* hero text on tablets and phones is arranged automatically: saved offsets only apply on large screens */
+var NARROW=window.matchMedia?window.matchMedia('(max-width:991px)'):null;
+function heroNarrow(e,k){return k==='translate'&&!!NARROW&&NARROW.matches&&!!e.closest&&!!e.closest('.slider_img')}
 function apply(o,e,T){var v=o.v||{},a=o.a,p,nx;lastNew=null;
-if(a==='style'){var pr={},inh=e.classList.contains('fe-inh');Object.keys(v).forEach(function(k){pr[k]=[e.style.getPropertyValue(k),e.style.getPropertyPriority(k)];if(v[k]==='')e.style.removeProperty(k);else e.style.setProperty(k,v[k],'important')});if('color' in v)e.classList.toggle('fe-inh',!!v.color);
+if(a==='style'){var pr={},inh=e.classList.contains('fe-inh');Object.keys(v).forEach(function(k){pr[k]=[e.style.getPropertyValue(k),e.style.getPropertyPriority(k)];if(v[k]===''||heroNarrow(e,k))e.style.removeProperty(k);else e.style.setProperty(k,v[k],'important')});if('color' in v)e.classList.toggle('fe-inh',!!v.color);
  return function(){Object.keys(pr).forEach(function(k){if(pr[k][0]==='')e.style.removeProperty(k);else e.style.setProperty(k,pr[k][0],pr[k][1])});e.classList.toggle('fe-inh',inh);if(!e.getAttribute('style'))e.removeAttribute('style')}}
 if(a==='del'){p=e.parentNode;nx=e.nextSibling;p.removeChild(e);return function(){p.insertBefore(e,nx)}}
 if(a==='dup'){var c=strip(e.cloneNode(true));e.parentNode.insertBefore(c,e.nextSibling);lastNew=c;return function(){c.remove()}}
@@ -275,4 +278,6 @@ var CSS='.fe-ui{font-family:inherit}.fe-hide{position:absolute;opacity:0;pointer
 +'.fe-hr{border:0;border-top:2px solid var(--gold,#cbb58b);margin:24px 0}.fe-sec{padding:50px 0}'
 +'.fe-cg{position:fixed;top:0;bottom:0;width:0;border-left:2px dashed #d32f2f;z-index:1955;pointer-events:none;display:none}.fe-cg.ok{border-left:2px solid #1e9e4a}.fe-cb{position:fixed;left:50%;transform:translateX(-50%);z-index:1956;pointer-events:none;display:none;background:#1b2238;color:#fff;padding:5px 14px;border-radius:12px;font-size:13px;box-shadow:0 4px 14px rgba(0,0,0,.3)}.fe-cb.ok{background:#1e9e4a}'
 +'@media(max-width:900px){.fe-tools{flex-wrap:nowrap;overflow-x:auto}.fe-g{flex:0 0 auto}}';
+/* crossing the tablet/desktop breakpoint: reload once so hero text offsets are applied or dropped correctly */
+if(NARROW&&NARROW.addEventListener)NARROW.addEventListener('change',function(){if(!active&&document.querySelector('.slider_img'))setTimeout(function(){if(!active)location.reload()},300)});
 })();
