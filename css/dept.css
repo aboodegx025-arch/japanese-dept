@@ -367,4 +367,18 @@ html[data-night=on] .t-deg{color:#cbb58b}
 .slider_img .carousel-caption{top:auto;bottom:clamp(80px,14%,140px);transform:none;padding-bottom:20px}
 .slider_title{margin:0}
 @media(max-width:991px){.slider_img img.photo{min-height:580px}.slider_img .carousel-caption{bottom:44px}.slider_title h1{margin-bottom:12px}.slider_title .slider-btn{margin-top:20px}}
+@media(min-width:992px){.slider_img .carousel-caption{bottom:clamp(80px,22%,260px)}}
+@media(min-width:992px){.navbar-nav .nav-link{font-size:calc(18px * var(--nav-s,1))!important}.navbar-nav .dropdown-item{font-size:calc(17px * var(--nav-s,1))!important}}
 
+
+/* hero text: on large screens the whole caption scales with the hero like a picture (so the saved positions look the same on every desktop/iPad-landscape width); on tablets/phones it is arranged automatically */
+.slider_img{--hs:1}
+@media(min-width:992px){.slider_img .carousel-caption{bottom:22%;left:50%;right:auto;width:calc(70% / var(--hs));margin-left:calc(-35% / var(--hs));transform:scale(var(--hs));transform-origin:50% 100%}}
+@media(max-width:991px){
+.slider_img .carousel-caption{left:6%;right:6%;bottom:56px;padding-bottom:0}
+.slider_title{display:flex;flex-direction:column;align-items:center}
+.slider_title h1{order:1;font-size:clamp(26px,7.4vw,42px);min-height:0;margin:0 0 6px}
+.slider_title .jp-big{order:2;font-size:clamp(15px,4.2vw,20px);letter-spacing:4px;margin:0 0 12px;min-height:0}
+.slider_title h4{order:3;font-size:clamp(13px,3.7vw,17px);min-height:0;margin:0}
+.slider_title .slider-btn{order:4;margin-top:18px}
+}
