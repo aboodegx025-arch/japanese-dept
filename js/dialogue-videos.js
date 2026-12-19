@@ -24,7 +24,7 @@ function msg(title,text,okL,cb,danger){var f=shell(title);f.appendChild(el('p','
 function shrink(file,cb){var r=new FileReader();r.onerror=function(){cb(null)};r.onload=function(){var im=new Image();im.onerror=function(){cb(null)};im.onload=function(){try{var w=im.naturalWidth||800,h=im.naturalHeight||450,s=Math.min(1,1000/Math.max(w,h)),c=document.createElement('canvas');c.width=Math.max(1,Math.round(w*s));c.height=Math.max(1,Math.round(h*s));var x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,c.width,c.height);x.drawImage(im,0,0,c.width,c.height);cb(c.toDataURL('image/jpeg',.82))}catch(e){cb(null)}};im.src=r.result};r.readAsDataURL(file)}
 function find(id){for(var i=0;i<list.length;i++)if(list[i].id===id)return i;return -1}
 function render(){urls.forEach(function(u){URL.revokeObjectURL(u)});urls=[];root.innerHTML='';
-if(!list.length){root.appendChild(el('p','mg-empty','لم يُضف أي فيديو بعد.'));return}
+if(!list.length){root.appendChild(el('p','mg-empty','لم يُضف أي فيديو بعد. اضغط «تعديل الصفحة» ثم «إضافة فيديو».'));return}
 var grid=el('div','vd-grid');
 list.forEach(function(m){var c=el('div','vd-card'),fr=el('div','vd-frame');
 if(m.kind==='embed'){var f=el('iframe');f.src=m.src;f.title=m.title;f.setAttribute('allowfullscreen','');f.setAttribute('allow','autoplay; fullscreen; picture-in-picture');f.loading='lazy';fr.appendChild(f)}

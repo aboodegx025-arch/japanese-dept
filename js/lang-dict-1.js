@@ -142,7 +142,7 @@ window.LANG_D=(window.LANG_D||[]).concat([
 ["تصوير الفعاليات وكتابة أخبارها.", "Photographing events and writing their news.", "イベントの撮影とニュース記事の執筆。"],
 ["فيديوهات قصيرة لطلبة القسم وهم يمثّلون حوارات من الحياة اليومية باللغة اليابانية، تساعد على تثبيت العبارات الأساسية بالسماع والمشاهدة.", "Short videos of the department's students acting out everyday dialogues in Japanese, helping fix the basic phrases through listening and watching.", "学科の学生が日常会話を日本語で演じる短い動画です。聞いて見て、基本表現を身につけましょう。"],
 ["إضافة فيديو", "Add Video", "動画を追加"],
-["لم يُضف أي فيديو بعد.", "No video has been added yet.", "まだ動画は追加されていません。"],
+["لم يُضف أي فيديو بعد. اضغط «تعديل الصفحة» ثم «إضافة فيديو».", "No video has been added yet. Press “Edit Page”, then “Add Video”.", "まだ動画がありません。「ページを編集」を押して「動画を追加」を選んでください。"],
 ["النصوص المكتوبة للحوارات (للمراجعة)", "Written Dialogue Texts (for review)", "会話の台本（復習用）"],
 ["١ — التعارف", "1 — Introductions", "１ — 自己紹介"],
 ["٢ — في المطعم", "2 — At the Restaurant", "２ — レストランで"],

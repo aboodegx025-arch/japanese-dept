@@ -37,7 +37,7 @@ col.appendChild(a);return col}
 function fill(root,items,empty){root.innerHTML='';if(!items.length){root.appendChild(el('p','mg-empty',empty));return}items.forEach(function(m){root.appendChild(card(m))})}
 function render(){var b=bounds();lastWk=b.cur;purge(b);
 var c=list.filter(function(x){return x.t>=b.cur}).sort(function(a,b2){return b2.t-a.t}),p=list.filter(function(x){return x.t>=b.prev&&x.t<b.cur}).sort(function(a,b2){return b2.t-a.t});
-if(cur)fill(cur,c,'لم تُنشر أخبار هذا الأسبوع بعد.');
+if(cur)fill(cur,c,'لم تُنشر أخبار هذا الأسبوع بعد. اضغط «تعديل الصفحة» ثم «إضافة خبر».');
 if(prev)fill(prev,p,'لا توجد أخبار من الأسبوع الماضي.');
 var r=document.getElementById('wn-range');if(r)r.textContent='أخبار الأسبوع: '+rng(b.cur);
 var pr=document.getElementById('wn-prange');if(pr)pr.textContent='أخبار الأسبوع الماضي: '+rng(b.prev)+'. تبقى هنا حتى الأحد القادم ثم تُحذف نهائياً.';

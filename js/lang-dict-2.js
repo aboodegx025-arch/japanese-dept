@@ -11,12 +11,12 @@ window.LANG_D=(window.LANG_D||[]).concat([
 ["تحرير المجلة", "Magazine Editing", "マガジン編集"],
 ["انضم إلى الفريق", "Join the Team", "チームに参加"],
 ["إضافة مجلة", "Add Magazine", "マガジンを追加"],
-["لم تُضف أي مجلة بعد.", "No magazine has been added yet.", "まだ雑誌は追加されていません。"],
+["لم تُضف أي مجلة بعد. اضغط «تعديل الصفحة» من الزر أسفل الصفحة ثم «إضافة مجلة».", "No magazine has been added yet. Press “Edit Page” from the button at the bottom of the page, then “Add Magazine”.", "まだマガジンがありません。ページ下のボタンから「ページを編集」を押し、「マガジンを追加」を選んでください。"],
 ["أخبار الأسبوع الماضي", "News of Last Week", "先週のニュース"],
 ["لا توجد أخبار من الأسبوع الماضي.", "There is no news from last week.", "先週のニュースはありません。"],
 ["أخبار هذا الأسبوع", "This Week's News", "今週のニュース"],
 ["إضافة خبر", "Add News Item", "ニュースを追加"],
-["لم تُنشر أخبار هذا الأسبوع بعد.", "No news has been published this week yet.", "今週のニュースはまだ公開されていません。"],
+["لم تُنشر أخبار هذا الأسبوع بعد. اضغط «تعديل الصفحة» ثم «إضافة خبر».", "No news has been published this week yet. Press “Edit Page”, then “Add News Item”.", "今週のニュースはまだありません。「ページを編集」を押して「ニュースを追加」を選んでください。"],
 ["الأرشيف الأسبوعي", "Weekly Archive", "週ごとのアーカイブ"],
 ["كل أحد تنتقل أخبار الأسبوع إلى هنا، وتبقى أسبوعاً ثم تُحذف نهائياً.", "Every Sunday the week's news moves here, stays for one week, then is permanently deleted.", "毎週日曜日に今週のニュースがここへ移り、1週間残ってから完全に削除されます。"],
 ["هل لديك خبر؟", "Have a news item?", "ニュースがありますか？"],
@@ -217,5 +217,3 @@ window.LANG_D=(window.LANG_D||[]).concat([
 ["التواصل", "Contact", "連絡先"],
 ["انستغرام", "Instagram", "Instagram"]
 ]);
-
-window.LANG_D=window.LANG_D||[];window.LANG_D.push(['دخول الإدارة','Admin login','管理者ログイン']);
